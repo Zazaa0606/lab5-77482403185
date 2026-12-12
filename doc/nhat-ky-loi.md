@@ -2,21 +2,22 @@
 
 ## Loi trong rtl/mul16.sv (buoc 2)
 
-- Smoke test (make sim):
-- tb_mul16 (make sim TB_TOP=tb_mul16), dong LOI dau tien:
-- Tren dang song: phep nhan nao, thoi diem, tin hieu nao khac voi dac ta:
-- Vi sao smoke test khong thay:
-- Dong RTL sai va cach sua:
-
+- Smoke test (make sim):PASS 206/206
+- tb_mul16 (make sim TB_TOP=tb_mul16), dong LOI dau tien: 13 x 11 tra ve 0x00000000 thay vi 0x0000008F
+- Tren dang song: phep nhan nao, thoi diem, tin hieu nao khac voi dac ta:mplier[0] = 1 nhung acc khong cong
+- Vi sao smoke test khong thay: Giu nguyen dau vao b trong qua trinh tinh
+- Dong RTL sai va cach sua: Done 57 su dung b[cnt], can thay bang mplier[0]
+- Thoi diem loi dau tin duoc scoreboard bao: 205ns
+- Sau khi sua: Verilator va Icarus deu PASS 308/308, Smoke test PASS 206/206
 ## 5 ban RTL cua giang vien
 
 | Ban | Smoke test (make bug N=..) | tb_mul16 (make bug N=.. TB_TOP=tb_mul16) |
 |-----|--------------------------------|------------------------------------------|
-| 1   |                                |                                          |
-| 2   |                                |                                          |
-| 3   |                                |                                          |
-| 4   |                                |                                          |
-| 5   |                                |                                          |
+| 1   | PASS                           |                                          |
+| 2   | PASS                           |                                          |
+| 3   | FAIL                           |                                          |
+| 4   | FAIL                           |                                          |
+| 5   | PASS                           |                                          |
 
 ## Ban 1
 
